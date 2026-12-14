@@ -1,5 +1,8 @@
 # ROOM-5
 
+##Here is the public link to my app. Click below to get started:
+🔗 [https://room-5.r-5.workers.dev/lobby]
+
 ROOM-5 is a small-group chat application with a React website, an Expo mobile app, and a shared Express + Socket.io backend. Choose a guest name and avatar, create a room, and share its link or code to start a conversation without registering an account.
 
 Rooms are designed for up to five active guests. PostgreSQL stores guest profiles, rooms, memberships, and messages; Socket.io delivers messages and presence updates in real time.
